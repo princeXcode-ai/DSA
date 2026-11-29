@@ -36,6 +36,12 @@ public class practice {
         }
         for(int ele : arr1){
             System.out.print(ele+" ");
+
+        System.System.out.println(lo);
+        System.System.out.println(hi);
+        System.System.out.println(n);
+        
+
         }
     }
 }
