@@ -18,12 +18,13 @@ public class practice {
         // initially we find mid directly
         int mid1 = (hi+lo)/2;
         // but it dosen't work with large number 
-        System.out.println(mid1);
-        System.out.println(hi);
+        
+
+        int x = arr1.length;
 
         int arr1[] = {6,5,4,2,4,1};
 
-        int x = arr1.length;
+        
 
         for(int i = 0 ; i<x;i++){
             for(int j = 0; j<x-1;j++){
@@ -38,8 +39,9 @@ public class practice {
             System.out.print(ele+" ");
 
         System.out.println(lo);
-        System.out.println(hi);
         System.out.println(n);
+        System.out.println(hi);
+        
         
 
         }
