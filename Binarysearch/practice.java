@@ -41,6 +41,19 @@ public class practice {
         System.out.println(lo);
         System.out.println(n);
         System.out.println(hi);
+
+        int neg =0, pos= 0;
+        int a=0;
+
+        for(int i=0; i<arr.length; i++){
+            if(arr[i]<0) neg++;
+            else if(arr[i]==0) a++;
+            else pos++;
+        }
+        if(pos>=neg){
+            System.out.println(pos);
+        }
+        else System.out.println(neg);
         
         
 
