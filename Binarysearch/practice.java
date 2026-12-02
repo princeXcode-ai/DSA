@@ -29,9 +29,9 @@ public class practice {
         for(int i = 0 ; i<x;i++){
             for(int j = 0; j<x-1;j++){
                 if(arr1[j]>arr1[j+1]){
-                    int temp = arr1[j];
-                    arr1[j] = arr1[j+1];
-                    arr1[j+1] = temp;
+                    if(arr1[i]<arr1[i+1]){
+                        System.out.print("hello world");
+                    }
                 }
             }
         }
