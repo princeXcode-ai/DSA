@@ -21,7 +21,6 @@ public class Profitloss {
         if (sp-cp== 0)
             System.out.print("no profit no loss");
 
-
     }
 }
 // add percentaage lose and profit 

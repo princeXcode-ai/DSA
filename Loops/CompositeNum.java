@@ -5,17 +5,17 @@ public class CompositeNum {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter Number: ");
         int n = sc.nextInt();
+        int p =0;
 
         for (int i = 2; i <= n-1 ; i += 1 ) {
             if ( n%i == 0) {
                 System.out.println("composite number ");
+                p =1;
                 break;
             }
-            else {
-                System.out.println("not a composite number ");
-                break;
-            }
+            
         }
+        if(p==0) System.out.println("not a composite number");
 
     }
 }
