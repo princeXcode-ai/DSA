@@ -1,6 +1,6 @@
 public class max_integer {
     public static void main(String[] args) {
-        int[] arr= new int[]{-2, -1, -1, 1, 2, 3};
+        int[] arr= new int[]{-2, -1, -1,0,0, 1, 2, 3};
 
         int neg =0, pos= 0;
         int a=0;
@@ -15,4 +15,4 @@ public class max_integer {
         }
         else System.out.println(neg);
     }
-}
+}   
