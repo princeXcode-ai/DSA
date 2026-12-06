@@ -15,5 +15,4 @@ public class Int_Pattern{
 
         }
     }
-
 }
