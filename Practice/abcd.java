@@ -18,5 +18,7 @@ public class abcd {
         }
 
         System.out.println(found ? "hello" : "hii");
+        System.out.println(found ? "even" : "odd");
+        
     }
 }
