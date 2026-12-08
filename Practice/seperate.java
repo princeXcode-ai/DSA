@@ -29,8 +29,9 @@ public class seperate {
         for(int ele: arr2){
             System.out.print(ele);
         }
-
         
+        System.out.print(numofOne);
+        System.out.print(numofZero);
 
     }
 }
