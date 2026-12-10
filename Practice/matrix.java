@@ -1,4 +1,4 @@
-public class matrix {
+public class marix {
     public int searchmat(int arr[][],int target){
         int rows = arr.length, cols = arr[0].length;
         int lo = 0 , hi = rows*cols -1;

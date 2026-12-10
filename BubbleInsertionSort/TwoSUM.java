@@ -1,9 +1,14 @@
+
+import java.util.Arrays;
+
 public class TwoSUM {
     public static void main(String[] args) {
         int arr[] ={7,0,4,3,2,8,10};
-        int target = 9;
+        int target = 5;
         int n = arr.length;
         boolean flag = false;
+        Arrays.sort(arr);
+        
 
         int i =0; 
         int j = n-1;
