@@ -7,7 +7,7 @@ public class Rev_selection {
             int max =Integer.MIN_VALUE;
             int mxdx= -1;
 
-            for(int j =0;j<n-i; j++){
+            for(int j =0;j<n-i; j++){  
                 if(arr[j]>max){
                     max = arr[j];
                     mxdx = j;
