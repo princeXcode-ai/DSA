@@ -14,6 +14,5 @@ public class ArraysBasics{
         arr[1]=11;
         arr[2]=12;
         arr[3]=13;
-
     }
 }

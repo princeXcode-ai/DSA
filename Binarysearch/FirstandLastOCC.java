@@ -5,7 +5,7 @@ public class FirstandLastOCC {
         int arr[] = {1,2,3,3,3,3,4,4,5};
         int tar = 3;
         ArrayList<Integer> ans = new ArrayList<>();
-        int lo =0 , hi = arr.length-1 ;
+        int lo =0 , hi = arr.length - 1;  
         int idx = -1;
 
 // first occurance
