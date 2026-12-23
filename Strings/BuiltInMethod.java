@@ -12,8 +12,11 @@ public class BuiltInMethod{
             System.out.println("happy");
         }
         System.out.println(st.endsWith("al"));
+
         System.out.println(st.startsWith("Arp"));
+
         System.out.println(st.compareTo(sp));
+        
         System.out.println(sp.compareTo(st));
 
     }

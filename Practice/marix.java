@@ -17,7 +17,7 @@ public class marix {
     }
     public static void main(String[] args) {
         int arr[][] = {{1, 5, 9}, {14, 20, 21}, {30, 34, 43}}, x = 14;
-        int p = matrix.searchmat(arr,x);
+        int p = searchmat(arr,x);
 
         if(p== 17) System.out.print("yes element present");
         else System.out.println("no");
