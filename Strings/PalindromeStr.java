@@ -19,7 +19,9 @@ public class PalindromeStr {
         }
         if(p==0){
             System.out.println(true);
+
         }
+        
         else System.out.println(false);
     }
 }
