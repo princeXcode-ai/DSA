@@ -16,7 +16,6 @@ public class hw2 {
             }
             System.out.println();
         }
-
     }
 }
 
