@@ -5,5 +5,8 @@ public class StringTocharArray {
 
         // isTareekeKoCamelCaseKehteHai
         //IsTareekeKoCamelCaseKehteHai
+        for(char ele : arr){
+            System.out.print(ele+" ");
+        }
     }
 }
